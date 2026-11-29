@@ -26,9 +26,9 @@ http://stream.mcquack.net/235/index.m3u8
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd
 
 
-EXTINF:-1 group-title="1. INDONESIA;LIGA BELANDA", Inews Ox
+#EXTINF:-1 group-title="1. INDONESIA;LIGA BELANDA", Inews Ox
 #EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux; Android 13) ExoPlayerLib/2.18.1
-https://tvratu.my.id/oxygen/index.m3u8?id=inews
+https://ott.rocket-ott.shop/oxygen/index.m3u8?id=inews
 
 EXTINF:-1 group-title="1. INDONESIA" tvg-logo="https://imgur.com/aU7FIqE.png",TRANS TV Max
 #KODIPROP:inputstream.adaptive.manifest_type=dash
@@ -334,9 +334,13 @@ https://op-group1-densxvisionhd-1.dens.tv/h/h40/index.m3u8
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/wjeweupwyc/out/v1/8197c8e055c94a868623653ac55c10bf/cenc.mpd
 
 
-EXTINF:-1 group-title="1. INDONESIA;LIGA BELANDA", KOMPAS TV Ox
+#EXTINF:-1 group-title="1. INDONESIA;LIGA BELANDA", KOMPAS TV Ox
 #EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux; Android 13) ExoPlayerLib/2.18.1
-https://tvratu.my.id/oxygen/index.m3u8?id=kompastv
+https://ott.rocket-ott.shop/oxygen/index.m3u8?id=kompastv
+
+#EXTINF:-1 group-title="1. INDONESIA;LIGA BELANDA", TV ONE Ox
+#EXTVLCOPT:http-user-agent=Oxygen TV/5.9.240112 (Linux; Android 13) ExoPlayerLib/2.18.1
+https://ott.rocket-ott.shop/oxygen/index.m3u8?id=tvone
 
 
 EXTINF:-1 group-title="TIMNAS"  tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUQE_VoFA1JXKBs6JlGA&s", LIVE ONLY 1
