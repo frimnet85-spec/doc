@@ -1948,6 +1948,7 @@ https://tvratu.my.id/vid/index.mpd?id=733&type=dash
 #EXTVLCOPT:Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1; SV1; .NET CLR 1.0.3705; .NET CLR 1.1.4322)
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://rplus.inisemar.my.id/rcti.m3u8
 https://bandeltv.xyz/sc1980/2025/rplus/index.m3u8?id=rcti
 
 ---
@@ -1969,6 +1970,7 @@ https://rpluz.ben45mcc.workers.dev/index.m3u8?ch=rcti
 #EXTVLCOPT:Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1; SV1; .NET CLR 1.0.3705; .NET CLR 1.1.4322)
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://linier-gtv.rctiplus.id/gtv-sdi-avc1_1000000=7-mp4a_96000=1.m3u8
 https://bandeltv.xyz/sc1980/2025/rplus/index.m3u8?id=gtv
 
 
@@ -1992,6 +1994,7 @@ https://rpluz.ben45mcc.workers.dev/index.m3u8?ch=gtv
 #EXTVLCOPT:Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1; SV1; .NET CLR 1.0.3705; .NET CLR 1.1.4322)
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://linier-mnctv.rctiplus.id/mnctv-sdi-avc1_1000000=17-mp4a_96000=1.m3u8
 https://bandeltv.xyz/sc1980/2025/rplus/index.m3u8?id=mnc
 
 
@@ -2015,6 +2018,7 @@ https://rpluz.ben45mcc.workers.dev/index.m3u8?ch=mnctv
 #EXTVLCOPT:Mozilla/5.0 (compatible; MSIE 6.0; Windows NT 5.1; SV1; .NET CLR 1.0.3705; .NET CLR 1.1.4322)
 #EXTVLCOPT:http-origin=https://www.rctiplus.com
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://linier-inews.rctiplus.id/inews-sdi-avc1_1000000=22-mp4a_96000=1.m3u8
 https://bandeltv.xyz/sc1980/2025/rplus/index.m3u8?id=inews
 
 
