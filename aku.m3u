@@ -16,6 +16,10 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ttguqv2dus/out/v1
 #EXTINF:0 group-title="LIGA INGGRIS" tvg-id="4571" tvg-logo="http://epg.one/img/4571.png" tvg-rec="0",Sky Sports Main Event HD  (UK)
 https://raw.githubusercontent.com/jrpahe-del/M3U8/refs/heads/main/skysportm.m3u8
 
+#EXTINF:0 group-title="LIGA INGGRIS" tvg-id="4571" tvg-logo="g/4571.png" tvg-rec="0",Mono 29
+#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
+
 
 #EXTINF:-1 tvg-logo="https" group-title="LIGA INGGRIS",SKY SPORT PREMIER LEAGUE INGGRIS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) MPF.Players/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36
